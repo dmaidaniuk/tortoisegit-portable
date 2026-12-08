@@ -3,7 +3,7 @@ on:
   push:
     # Sequence of patterns matched against refs/tags
     tags:
-      - 'v*' # e.g. v2.19.2.0
+      - 'v*' # e.g. v2.19.3.0
       - 'c*'
   workflow_dispatch:
 
@@ -16,8 +16,8 @@ jobs:
     runs-on: windows-latest
     env:
       # TortoiseGit release to package. Download folders are named after the
-      # minor release (2.19.0.0), the files after the exact build (2.19.2.0).
-      TGIT_VERSION: 2.19.2.0
+      # minor release (2.19.0.0), the files after the exact build (2.19.3.0).
+      TGIT_VERSION: 2.19.3.0
       LESSMSI_VERSION: 2.12.9
       # TortoiseGit location written into the bundled context-menu .reg files.
       # Users who unpack elsewhere must regenerate them (see README).

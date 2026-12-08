@@ -7,7 +7,7 @@ extracted to disk and nothing depends on enumeration order.
 The ID -> action mapping is taken from TortoiseGit's own sources:
   src/TortoiseShell/resource.h  (IDI_* values)
   src/TortoiseShell/MenuInfo.cpp (which IDI_* each shell command uses)
-IDs are identical in 2.13.0.0 and 2.19.2.0. Before writing anything, the
+IDs are identical in 2.13.0.0 and 2.19.3.0. Before writing anything, the
 script checks that every ID exists in the DLL and aborts otherwise.
 
 Usage:
